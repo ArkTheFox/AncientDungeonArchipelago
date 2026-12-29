@@ -1,4 +1,5 @@
-# AncientDungeonArchipelago
+# AncientDungeon
+Archipelago
 
 **The mod manager's Install button won't work for this mod.** Use Manual Download or the installer, and follow the steps under Installation.
 
