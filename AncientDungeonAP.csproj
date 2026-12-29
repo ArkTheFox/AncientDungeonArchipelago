@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build: dotnet build -c Release -p:GameDir="C:\path\to\Ancient Dungeon VR" -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)/dotnet/System*.dll;$(GameDir)/dotnet/mscorlib.dll;$(GameDir)/dotnet/netstandard.dll" Exclude="$(GameDir)/dotnet/System.IO.Compression.Native.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/core/*.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/interop/*.dll" Exclude="$(GameDir)/BepInEx/interop/Il2CppMono.Security.dll" Private="false" />
+  </ItemGroup>
+</Project>
